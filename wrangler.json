@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "flowershop01",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "c680f221-4ace-464c-9182-01e35b2081fd",
+			"database_name": "flower-shop-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
